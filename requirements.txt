@@ -1,0 +1,15 @@
+# Core
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+numpy<2.0
+
+# Utils
+tqdm
+matplotlib
+seaborn
+scikit-learn
+sacrebleu
+opencv-python
+spacy
+
